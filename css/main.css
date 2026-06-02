@@ -119,7 +119,7 @@ select {
   padding: 18px 24px;
   border: none;
   border-radius: 8px;
-  width: 200px;
+  width: 180px;
 }
 .input-wrap input {
   width: 100%;
@@ -156,6 +156,22 @@ option {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 75px;
+}
+
+@media (max-width: 660px) {
+  .flags-container {
+    justify-content: center;
+  }
+}
+@media (max-width: 720px) {
+  .input-wrap {
+    max-width: 280px;
+  }
+}
+@media (max-width: 550px) {
+  .input-wrap {
+    max-width: 250px;
+  }
 }
 @media (max-width: 460px) {
   .flags-container {
